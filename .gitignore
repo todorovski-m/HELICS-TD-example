@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+tasks.ini
+
+# macOS
+.DS_Store
+
+# Simulation outputs
+results_24h.csv

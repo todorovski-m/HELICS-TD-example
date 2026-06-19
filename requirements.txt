@@ -1,0 +1,4 @@
+helics==3.6.1
+pypower==5.1.19
+opendssdirect.py==0.9.4
+numpy==2.2.6
